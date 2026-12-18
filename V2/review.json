@@ -1,0 +1,49 @@
+{
+  "1": {
+    "all_channels_over_250_percent": 0.0038580246913580245,
+    "shadow_patch_median_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "120": {
+    "all_channels_over_250_percent": 0.008487654320987654,
+    "shadow_patch_median_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "240": {
+    "all_channels_over_250_percent": 0.0011574074074074073,
+    "shadow_patch_median_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "360": {
+    "all_channels_over_250_percent": 0.07658179012345678,
+    "shadow_patch_median_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "480": {
+    "all_channels_over_250_percent": 0.0073302469135802465,
+    "shadow_patch_median_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "adjacent_luma_MAE_min_median_max": [
+    0.6397395833333334,
+    1.9753472222222221,
+    5.166666666666667
+  ],
+  "max_step_at_frame": 438,
+  "faststart": true
+}

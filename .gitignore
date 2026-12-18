@@ -1,0 +1,14 @@
+﻿# 逐格原圖（各版約 15GB，可用腳本重新渲染）
+frames/
+Frames/
+**/frames/
+**/Frames/
+# 測試與中間產物
+Studies/
+**/Studies/
+Lookdev/
+**/Lookdev/
+*.part
+*.blend1
+*.log
+*.bmp
